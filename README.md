@@ -3,5 +3,3 @@
     <img src="https://3itx.tech/api/card" alt="Discord Presence">
   </a>
 </div>
-
-### Hi I Like Rice 🍚
